@@ -1,0 +1,138 @@
+/* Complete CSS Reset and Override */
+@import url('https://fonts.googleapis.com/css2?family=Charter:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* Hard reset everything */
+* {
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Force body and root styling */
+html, body, #root {
+  font-family: 'Charter', Georgia, 'Times New Roman', serif !important;
+  background: white !important;
+  background-color: white !important;
+  color: #1a1a1a !important;
+  line-height: 1.6 !important;
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+}
+
+/* Override ALL backgrounds */
+div, section, article, header, main {
+  background: white !important;
+  background-color: white !important;
+  font-family: 'Charter', Georgia, 'Times New Roman', serif !important;
+}
+
+/* Force typography */
+h1, h2, h3, h4, h5, h6, p, span, a, button {
+  font-family: 'Charter', Georgia, 'Times New Roman', serif !important;
+  color: #1a1a1a !important;
+}
+
+/* Remove any green backgrounds specifically */
+div[style*="green"], 
+div[style*="rgba(34, 197, 94"],
+div[style*="rgb(34, 197, 94"] {
+  background: white !important;
+  background-color: white !important;
+}
+
+/* Force white on layout elements only */
+div:not(button):not([class*="bg-"]):not(.debug-panel):not([style*="absolute"]),
+section:not(button):not([class*="bg-"]),
+article:not(button):not([class*="bg-"]):not(.card-container),
+main:not(button):not([class*="bg-"]) {
+  background: white !important;
+  background-color: white !important;
+}
+
+/* Preserve button styling */
+button {
+  font-family: 'Charter', Georgia, 'Times New Roman', serif !important;
+}
+
+button.bg-black,
+button[class*="bg-black"] {
+  background-color: #000000 !important;
+  color: white !important;
+}
+
+button.bg-red-600,
+button[class*="bg-red"] {
+  background-color: #dc2626 !important;
+  color: white !important;
+}
+
+button.bg-blue-600,
+button[class*="bg-blue"] {
+  background-color: #2563eb !important;
+  color: white !important;
+}
+
+/* Priority badges */
+div[style*="backgroundColor: '#ef4444'"],
+div[style*="background-color: #ef4444"],
+.priority-badge {
+  background-color: #ef4444 !important;
+  color: white !important;
+}
+
+/* Timestamp badges */
+div[style*="backgroundColor: 'rgba(0, 0, 0, 0.75)'"],
+div[style*="background-color: rgba(0, 0, 0, 0.75)"] {
+  background-color: rgba(0, 0, 0, 0.75) !important;
+  color: white !important;
+}
+
+/* Hover states */
+button:hover {
+  opacity: 0.9 !important;
+}
+
+/* Text visibility */
+button span, button svg {
+  color: inherit !important;
+}
+
+/* Card specific overrides */
+.card-container,
+article {
+  background: white !important;
+  background-color: white !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1) !important;
+  overflow: hidden !important;
+  margin-bottom: 16px !important;
+}
+
+.card-container:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Grid layout */
+.card-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)) !important;
+  gap: 1.5rem !important;
+  background: white !important;
+}
+
+/* Image containers */
+.card-container img {
+  width: 100% !important;
+  height: 200px !important;
+  object-fit: cover !important;
+}
+
+/* Debug panel styling */
+.debug-panel {
+  background: #fef3c7 !important;
+  border: 1px solid #f59e0b !important;
+  padding: 1rem !important;
+  border-radius: 0.5rem !important;
+  margin: 1rem 0 !important;
+}

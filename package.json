@@ -1,0 +1,33 @@
+{
+  "name": "youtube-video-analyzer",
+  "version": "1.0.0",
+  "description": "Unified YouTube video analysis system with transcript analysis, screenshot capture, and modern web app generation",
+  "main": "create-project.js",
+  "type": "commonjs",
+  "scripts": {
+    "create": "node create-project.js",
+    "help": "node create-project.js --help"
+  },
+  "keywords": [
+    "youtube",
+    "video-analysis",
+    "transcript-analysis",
+    "screenshot-capture",
+    "react",
+    "web-app",
+    "ai-powered"
+  ],
+  "author": "Video Analysis System",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "natural": "^6.0.0",
+    "compromise": "^14.0.0",
+    "stopword": "^2.0.0"
+  },
+  "bin": {
+    "create-video-project": "./create-project.js"
+  }
+}

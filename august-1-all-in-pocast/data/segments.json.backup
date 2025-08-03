@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "title": "How<00:00:00",
+    "startTime": "00:00",
+    "endTime": "13:58",
+    "startSeconds": 0,
+    "endSeconds": 838,
+    "description": "680><c> important</c><00:07:46",
+    "keyQuote": "680><c> important</c><00:07:46",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment1"
+  },
+  {
+    "id": 2,
+    "title": "important Analysis",
+    "startTime": "13:58",
+    "endTime": "27:56",
+    "startSeconds": 838,
+    "endSeconds": 1676,
+    "description": "</c> think were very important",
+    "keyQuote": "120><c> important",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment2"
+  },
+  {
+    "id": 3,
+    "title": "&gt;&gt; Reliable",
+    "startTime": "27:56",
+    "endTime": "41:54",
+    "startSeconds": 1676,
+    "endSeconds": 2514,
+    "description": "320><c> important</c> Let's put that aside",
+    "keyQuote": "320><c> important</c> Let's put that aside",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment3"
+  },
+  {
+    "id": 4,
+    "title": "&gt;&gt; Can I go out on a limb",
+    "startTime": "41:54",
+    "endTime": "55:52",
+    "startSeconds": 2514,
+    "endSeconds": 3352,
+    "description": "960><c> important</c><00:46:49",
+    "keyQuote": "960><c> important</c><00:46:49",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment4"
+  },
+  {
+    "id": 5,
+    "title": "&gt;&gt; AI is going to put everyone out of work",
+    "startTime": "55:52",
+    "endTime": "01:09:50",
+    "startSeconds": 3352,
+    "endSeconds": 4190,
+    "description": "</c> something super important",
+    "keyQuote": "680><c> important",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important",
+      "significant"
+    ],
+    "filename": "segment5"
+  },
+  {
+    "id": 6,
+    "title": "an adverse effect on the consumer",
+    "startTime": "01:09:50",
+    "endTime": "01:23:48",
+    "startSeconds": 4190,
+    "endSeconds": 5028,
+    "description": "760><c> significant</c><01:10:08",
+    "keyQuote": "760><c> significant</c><01:10:08",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "insight",
+      "significant"
+    ],
+    "filename": "segment6"
+  }
+]

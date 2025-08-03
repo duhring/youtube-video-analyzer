@@ -1,0 +1,53 @@
+/* Clean override styles */
+@import url('https://fonts.googleapis.com/css2?family=Charter:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* Reset everything */
+* {
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Force body styling */
+body, html, #root {
+  font-family: 'Charter', Georgia, 'Times New Roman', serif !important;
+  background: white !important;
+  color: #1a1a1a !important;
+  line-height: 1.6 !important;
+}
+
+/* Remove any existing backgrounds */
+div {
+  background: transparent !important;
+}
+
+/* Force card styling */
+.card-container {
+  background: white !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1) !important;
+  overflow: hidden !important;
+}
+
+.card-container:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Charter', Georgia, 'Times New Roman', serif !important;
+  color: #1a1a1a !important;
+}
+
+p, span, div {
+  font-family: 'Charter', Georgia, 'Times New Roman', serif !important;
+}
+
+/* Grid layout */
+.card-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)) !important;
+  gap: 1.5rem !important;
+  background: white !important;
+}

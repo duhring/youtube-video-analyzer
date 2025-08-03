@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1,
+    "title": "Ed likes to think he's important,",
+    "startTime": "00:00",
+    "endTime": "07:20",
+    "startSeconds": 0,
+    "endSeconds": 440,
+    "description": "Ed likes to think he's important,",
+    "keyQuote": "Ed likes to think he's important,",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment1"
+  },
+  {
+    "id": 2,
+    "title": "880 important",
+    "startTime": "14:40",
+    "endTime": "22:00",
+    "startSeconds": 880,
+    "endSeconds": 1320,
+    "description": "Discussion focusing on important with insights from the conversation.",
+    "keyQuote": "\"Key insights from this segment of the discussion.\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment2"
+  },
+  {
+    "id": 3,
+    "title": "760 important, that, which i think is more important, that, which i think is more important, which",
+    "startTime": "22:00",
+    "endTime": "29:20",
+    "startSeconds": 1320,
+    "endSeconds": 1760,
+    "description": "760 important, that, which i think is more important, that, which i think is more important, which",
+    "keyQuote": "\"Key insights from this segment of the discussion.\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment3"
+  },
+  {
+    "id": 4,
+    "title": "000 insights",
+    "startTime": "36:40",
+    "endTime": "44:00",
+    "startSeconds": 2200,
+    "endSeconds": 2640,
+    "description": "Discussion focusing on insight with insights from the conversation.",
+    "keyQuote": "\"Key insights from this segment of the discussion.\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "insight"
+    ],
+    "filename": "segment4"
+  },
+  {
+    "id": 5,
+    "title": "599 significantly",
+    "startTime": "44:00",
+    "endTime": "51:20",
+    "startSeconds": 2640,
+    "endSeconds": 3080,
+    "description": "599 significantly",
+    "keyQuote": "\"Key insights from this segment of the discussion.\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important",
+      "significant"
+    ],
+    "filename": "segment5"
+  },
+  {
+    "id": 6,
+    "title": "839 important",
+    "startTime": "51:20",
+    "endTime": "58:40",
+    "startSeconds": 3080,
+    "endSeconds": 3520,
+    "description": "Discussion focusing on important with insights from the conversation.",
+    "keyQuote": "\"Key insights from this segment of the discussion.\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment6"
+  },
+  {
+    "id": 7,
+    "title": "Key Discussion Point",
+    "startTime": "29:20",
+    "endTime": "36:40",
+    "startSeconds": 1760,
+    "endSeconds": 2200,
+    "description": "Significant discussion point covering key topics from this segment of the video.",
+    "keyQuote": "\"Key insights from this segment of the discussion.\"",
+    "category": "Analysis",
+    "priority": "low",
+    "keywords": [],
+    "filename": "segment7"
+  },
+  {
+    "id": 8,
+    "title": "Key Discussion Point",
+    "startTime": "07:20",
+    "endTime": "14:40",
+    "startSeconds": 440,
+    "endSeconds": 880,
+    "description": "Significant discussion point covering key topics from this segment of the video.",
+    "keyQuote": "\"Key insights from this segment of the discussion.\"",
+    "category": "Analysis",
+    "priority": "low",
+    "keywords": [],
+    "filename": "segment8"
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "projectName": "Market Update, August 1",
+  "youtubeUrl": "https://youtu.be/IqkxaKDJ6hs?si=QEFm-FCBucpoT2Hx",
+  "qualitativeFocus": "key insights and breakthroughs",
+  "segmentCount": 8,
+  "videoFile": "video.mp4",
+  "hasLocalVideo": true,
+  "projectDir": "/Users/duhring/Development/youtube-video-analyzer/market-update-august-1",
+  "generatedAt": "2025-08-02T03:28:46.237Z",
+  "segments": [
+    {
+      "id": 1,
+      "title": "Today's<00:00:00",
+      "category": "Analysis",
+      "priority": "high",
+      "timeRange": "00:00 - 07:20"
+    },
+    {
+      "id": 2,
+      "title": "important Analysis",
+      "category": "Analysis",
+      "priority": "high",
+      "timeRange": "14:40 - 22:00"
+    },
+    {
+      "id": 3,
+      "title": "important Analysis",
+      "category": "Analysis",
+      "priority": "high",
+      "timeRange": "22:00 - 29:20"
+    },
+    {
+      "id": 4,
+      "title": "insight Analysis",
+      "category": "Analysis",
+      "priority": "high",
+      "timeRange": "36:40 - 44:00"
+    },
+    {
+      "id": 5,
+      "title": "Um, what what is Gen Z getting wrong",
+      "category": "Analysis",
+      "priority": "high",
+      "timeRange": "44:00 - 51:20"
+    },
+    {
+      "id": 6,
+      "title": "important Analysis",
+      "category": "Analysis",
+      "priority": "high",
+      "timeRange": "51:20 - 58:40"
+    },
+    {
+      "id": 7,
+      "title": "Key Discussion Point",
+      "category": "Analysis",
+      "priority": "low",
+      "timeRange": "29:20 - 36:40"
+    },
+    {
+      "id": 8,
+      "title": "Key Discussion Point",
+      "category": "Analysis",
+      "priority": "low",
+      "timeRange": "07:20 - 14:40"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "title": "This plug right now",
+    "startTime": "00:00",
+    "endTime": "13:58",
+    "startSeconds": 0,
+    "endSeconds": 838,
+    "description": "Even if you disagree with certain items on the margins and their ability to engage with leaders doing important work I think you can argue that the AI race is more important than the space race",
+    "keyQuote": "\"I think you can argue that the AI race is more important than the space race\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment1"
+  },
+  {
+    "id": 2,
+    "title": "That's to me very exciting",
+    "startTime": "13:58",
+    "endTime": "27:56",
+    "startSeconds": 838,
+    "endSeconds": 1676,
+    "description": "And so, Freeberg, you wanted to interject about this one because this is actually I'll be honest, Saxs, I'm surprised you're saying this was the most important one to you I like that you clarified it because it was the one that was mocked or kind of like people were like what why is this important",
+    "keyQuote": "\"And so those things reinforced by the various members of the cabinet I think were very important\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment2"
+  },
+  {
+    "id": 3,
+    "title": "We can pull up the stats",
+    "startTime": "27:56",
+    "endTime": "41:54",
+    "startSeconds": 1676,
+    "endSeconds": 2514,
+    "description": "The fact that you and I are debating it is important I just want to say, you know, this is such an important point, especially to me as a content creator and somebody who spent his career in this",
+    "keyQuote": "\"The fact that you and I are debating it is important\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment3"
+  },
+  {
+    "id": 4,
+    "title": "These deals will only go down in terms of dollar value from here",
+    "startTime": "41:54",
+    "endTime": "55:52",
+    "startSeconds": 2514,
+    "endSeconds": 3352,
+    "description": "But now when I see how important AI is in the global landscape and what China is doing, I think on the margins that this idea that these copyrights will mean idea that these copyrights will mean something &gt;&gt; in my mind, I am underwriting the value of these things going to zero and I'm asking myself instead for my businesses, how are we actually building a real defensible moat and not a piece of paper that we can use to sue somebody I don't know if you guys saw this Amazon deal with the New York Times for $25 million",
+    "keyQuote": "\"But now when I see how important AI is in the global landscape and what China is doing, I think on the margins that this idea that these copyrights will mean idea that these copyrights will mean something &gt;&gt; in my mind, I am underwriting the value of these things going to zero and I'm asking myself instead for my businesses, how are we actually building a real defensible moat and not a piece of paper that we can use to sue somebody\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment4"
+  },
+  {
+    "id": 5,
+    "title": "We're an hour in and we still have all the news",
+    "startTime": "55:52",
+    "endTime": "01:09:50",
+    "startSeconds": 3352,
+    "endSeconds": 4190,
+    "description": "&gt;&gt; Okay, Saxs, this is bringing up something super important &gt;&gt; It's not insignificant",
+    "keyQuote": "\"I think there are two lines worth taking significant note of\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important",
+      "significant"
+    ],
+    "filename": "segment5"
+  },
+  {
+    "id": 6,
+    "title": "It's in the red zone, 5 yard line",
+    "startTime": "01:09:50",
+    "endTime": "01:23:48",
+    "startSeconds": 4190,
+    "endSeconds": 5028,
+    "description": "So I think this is where a lot of folks are keeping a close eye on and it kind of provides a little bit of the support for the economists that are saying we should keep rates steady because if we are seeing a significant inflationary effect here it's worth noting that there's something that we need to be thoughtful about rate policy So I think in some of these categories we will see significant inflation where there is a very thin margin that the seller has in selling and in some of the categories where there's a monopoly and they have a big margin they're going to eat it because they don't want to have competition and they don't want to see pricing competition emerge",
+    "keyQuote": "\"So I think this is where a lot of folks are keeping a close eye on and it kind of provides a little bit of the support for the economists that are saying we should keep rates steady because if we are seeing a significant inflationary effect here it's worth noting that there's something that we need to be thoughtful about rate policy\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "insight",
+      "significant"
+    ],
+    "filename": "segment6"
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "title": "Today's number, $15 billion",
+    "startTime": "00:00",
+    "endTime": "07:20",
+    "startSeconds": 0,
+    "endSeconds": 440,
+    "description": "Ed likes to think he's important, but above all this \" And so I read her the riot act, which she was not used to because, you know, she's used to everyone kissing her ass",
+    "keyQuote": "\"Ed likes to think he's important, but above all this\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment1"
+  },
+  {
+    "id": 2,
+    "title": "We can't have that",
+    "startTime": "14:40",
+    "endTime": "22:00",
+    "startSeconds": 880,
+    "endSeconds": 1320,
+    "description": "So, I think that dynamic um, is incredibly important to watch because for the, you know, many years that we've been expanding and running a goods trade deficit, we've been expanding and running a services surplus in addition to a capital account surplus However, some of the declines we've seen recently in services like in the lodging and the hotel and the leisure space um have been pretty strong",
+    "keyQuote": "\"So, I think that dynamic um, is incredibly important to watch because for the, you know, many years that we've been expanding and running a goods trade deficit, we've been expanding and running a services surplus in addition to a capital account surplus\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment2"
+  },
+  {
+    "id": 3,
+    "title": "We'll be right back",
+    "startTime": "22:00",
+    "endTime": "29:20",
+    "startSeconds": 1320,
+    "endSeconds": 1760,
+    "description": "Stop moving it around based on the sector because ultimately companies will be able to adjust I think it'll be harder for smaller companies because they just don't have the the balance sheets or the cash positions or, you know, the flexibility to be able to diversify their sourcing",
+    "keyQuote": "\"But more show means more content to promote\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment3"
+  },
+  {
+    "id": 4,
+    "title": "We're back with Property Markets",
+    "startTime": "36:40",
+    "endTime": "44:00",
+    "startSeconds": 2200,
+    "endSeconds": 2640,
+    "description": "It's woven into the entire experience from portfolio insights to earnings call recaps &gt;&gt; So just to press pause you're recommending sectors that have lower margins because they've been overpunished",
+    "keyQuote": "\"It's woven into the entire experience from portfolio insights to earnings call recaps\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "insight"
+    ],
+    "filename": "segment4"
+  },
+  {
+    "id": 5,
+    "title": "I mean, it's gone up significantly",
+    "startTime": "44:00",
+    "endTime": "51:20",
+    "startSeconds": 2640,
+    "endSeconds": 3080,
+    "description": "I mean, it's gone up significantly So, I think that there are there are reasons for it, but I think that, you know, focusing on the long term um is is really important",
+    "keyQuote": "\"I mean, it's gone up significantly\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important",
+      "significant"
+    ],
+    "filename": "segment5"
+  },
+  {
+    "id": 6,
+    "title": "That's all I needed",
+    "startTime": "51:20",
+    "endTime": "58:40",
+    "startSeconds": 3080,
+    "endSeconds": 3520,
+    "description": "I'm going to be strategic about what it is that I want, what it is that I value, what is important to me, what my strengths are You can get all the right test scores and you still might not get in because they might decide that they have too many Asian women from Michigan and they just don't you just don't fit into their class",
+    "keyQuote": "\"I'm going to be strategic about what it is that I want, what it is that I value, what is important to me, what my strengths are\"",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment6"
+  },
+  {
+    "id": 7,
+    "title": "We've also got an inventory build that we're still working through",
+    "startTime": "29:20",
+    "endTime": "36:40",
+    "startSeconds": 1760,
+    "endSeconds": 2200,
+    "description": "But as you mentioned at the beginning of the show um you know it's been actually the fastest recovery you know from a from a bare market on an intraday basis because we did hit more than 20% down for the S&amp;P on an intraday basis But again, you know, if this you would need to see a much more material hit for those sectors and industries that have really really strong profit margins because a lot of those have been the ones that have been carrying, you know, most of most of the markets gains recently",
+    "keyQuote": "\"What does that tell you about the markets right now\"",
+    "category": "Analysis",
+    "priority": "low",
+    "keywords": [
+      "market",
+      "business"
+    ],
+    "filename": "segment7"
+  },
+  {
+    "id": 8,
+    "title": "These tariffs aren't really a big deal and it's going to be fine",
+    "startTime": "07:20",
+    "endTime": "14:40",
+    "startSeconds": 440,
+    "endSeconds": 880,
+    "description": "If you're in the business of services, as most of the most valuable companies in America are, you're fine because for whatever reason we've said services are okay &gt;&gt; Well, I think it's a, you know, I like that you put the market in quotes because there is a difference when you talk about, you know, the market at the index level versus at the sector or even at the industry level",
+    "keyQuote": "\"What would be your view on what the market thinks\"",
+    "category": "Analysis",
+    "priority": "low",
+    "keywords": [
+      "valuable",
+      "market",
+      "business"
+    ],
+    "filename": "segment8"
+  }
+]

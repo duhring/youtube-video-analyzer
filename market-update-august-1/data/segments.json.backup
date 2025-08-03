@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1,
+    "title": "Today's<00:00:00",
+    "startTime": "00:00",
+    "endTime": "07:20",
+    "startSeconds": 0,
+    "endSeconds": 440,
+    "description": "Ed likes to think he's important,<00:00:25",
+    "keyQuote": "Ed likes to think he's important,<00:00:25",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment1"
+  },
+  {
+    "id": 2,
+    "title": "important Analysis",
+    "startTime": "14:40",
+    "endTime": "22:00",
+    "startSeconds": 880,
+    "endSeconds": 1320,
+    "description": "880><c> important</c><00:15:47",
+    "keyQuote": "880><c> important</c><00:15:47",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment2"
+  },
+  {
+    "id": 3,
+    "title": "important Analysis",
+    "startTime": "22:00",
+    "endTime": "29:20",
+    "startSeconds": 1320,
+    "endSeconds": 1760,
+    "description": "760><c> important,</c> that, which I think is more important, that, which I think is more important, which<00:25:02",
+    "keyQuote": "760><c> important,</c> that, which I think is more important, that, which I think is more important, which<00:25:02",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment3"
+  },
+  {
+    "id": 4,
+    "title": "insight Analysis",
+    "startTime": "36:40",
+    "endTime": "44:00",
+    "startSeconds": 2200,
+    "endSeconds": 2640,
+    "description": "000><c> insights</c><00:39:44",
+    "keyQuote": "000><c> insights</c><00:39:44",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "insight"
+    ],
+    "filename": "segment4"
+  },
+  {
+    "id": 5,
+    "title": "Um, what what is Gen Z getting wrong",
+    "startTime": "44:00",
+    "endTime": "51:20",
+    "startSeconds": 2640,
+    "endSeconds": 3080,
+    "description": "599><c> significantly",
+    "keyQuote": "599><c> significantly",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important",
+      "significant"
+    ],
+    "filename": "segment5"
+  },
+  {
+    "id": 6,
+    "title": "important Analysis",
+    "startTime": "51:20",
+    "endTime": "58:40",
+    "startSeconds": 3080,
+    "endSeconds": 3520,
+    "description": "839><c> important</c><00:54:38",
+    "keyQuote": "839><c> important</c><00:54:38",
+    "category": "Analysis",
+    "priority": "high",
+    "keywords": [
+      "important"
+    ],
+    "filename": "segment6"
+  },
+  {
+    "id": 7,
+    "title": "Key Discussion Point",
+    "startTime": "29:20",
+    "endTime": "36:40",
+    "startSeconds": 1760,
+    "endSeconds": 2200,
+    "description": "&gt;&gt; Yeah,<00:29:20",
+    "keyQuote": "&gt;&gt; Yeah,<00:29:20",
+    "category": "Analysis",
+    "priority": "low",
+    "keywords": [],
+    "filename": "segment7"
+  },
+  {
+    "id": 8,
+    "title": "Key Discussion Point",
+    "startTime": "07:20",
+    "endTime": "14:40",
+    "startSeconds": 440,
+    "endSeconds": 880,
+    "description": "know bigger part of the longerterm know bigger part of the longerterm growth<00:07:21",
+    "keyQuote": "know bigger part of the longerterm know bigger part of the longerterm growth<00:07:21",
+    "category": "Analysis",
+    "priority": "low",
+    "keywords": [],
+    "filename": "segment8"
+  }
+]
